@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<opml version="1.0">
+  <head>
+    <title>krisyotam subscriptions</title>
+    <dateCreated>2025-11-25</dateCreated>
+    <ownerName>krisyotam</ownerName>
+  </head>
+  <body>
+    <outline title="Feeds" text="Feeds" type="folder">
+      <outline title="anime" text="anime" type="folder"/>
+      <outline title="humor" text="humor" type="folder"/>
+      <outline title="economics" text="economics" type="folder"/>
+      <outline title="literature" text="literature" type="folder"/>
+      <outline title="philo" text="philo" type="folder"/>
+      <outline title="politics" text="politics" type="folder"/>
+      <outline title="science" text="science" type="folder"/>
+      <outline title="statistics" text="statistics" type="folder">
+        <outline title="deep learning" text="deep learning" type="folder"/>
+        <outline title="genetics" text="genetics" type="folder"/>
+      </outline>
+      <outline title="tech" text="tech" type="folder"/>
+      <outline title="wiki" text="wiki" type="folder"/>
+      <outline title="torrent" text="torrent" type="folder"/>
+    </outline>
+  </body>
+</opml>

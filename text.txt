@@ -1,0 +1,4 @@
+In the folder other-feeds there are a list of personal feeds from researchers i respect. It contains the lists of 
+rss feeds they follow. I want you to extract each single line entry and organize them all into the items file. with 
+proper headers for good organization. also build out the structure of krisyotam.xml which will be my file that stores the 
+feeds i follow but add no feeds to it just the sturcture. 
